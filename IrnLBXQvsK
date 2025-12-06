@@ -1,0 +1,16 @@
+import random
+
+# Generate a random list of numbers
+random_numbers = [random.randint(1, 100) for _ in range(10)]
+
+# Sort the list in ascending order
+random_numbers.sort()
+
+# Print the sorted list
+print(random_numbers)
+
+# Check if the list contains any odd numbers
+has_odd_numbers = any(num % 2 != 0 for num in random_numbers)
+
+# Print the result
+print(f"Does the list contain any odd numbers? {has_odd_numbers}")
